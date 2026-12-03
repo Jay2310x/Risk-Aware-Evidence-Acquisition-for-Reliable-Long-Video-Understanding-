@@ -1,0 +1,32 @@
+# data and caches (never commit videos, frames, embeddings, weights)
+data/*
+cache/*
+outputs/*
+logs/
+!data/.gitkeep
+!cache/.gitkeep
+!outputs/.gitkeep
+*.mp4
+*.mkv
+*.avi
+*.webm
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.npz
+
+# secrets
+.env
+*.key
+hf_token*
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# notebooks
+.ipynb_checkpoints/

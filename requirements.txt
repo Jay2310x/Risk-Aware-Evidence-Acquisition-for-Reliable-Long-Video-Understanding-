@@ -1,0 +1,15 @@
+# Core (on Colab/Kaggle, torch is preinstalled; do not reinstall it)
+torch
+transformers
+accelerate
+bitsandbytes
+qwen-vl-utils
+decord
+av
+opencv-python
+numpy
+pandas
+scikit-learn
+pyyaml
+# Dev
+pytest
